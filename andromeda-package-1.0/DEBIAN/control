@@ -1,0 +1,9 @@
+Package: andromeda
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: Sebastian Lopez <spideybash4116@gmail.com>
+Depends: bash, coreutils
+Description: Some random thing I made
+ Some random thing I made

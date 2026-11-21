@@ -1,0 +1,19 @@
+#!/bin/sh
+
+set -e
+
+USERNAME="user"
+REALNAME="user"
+
+echo "Creating user: $USERNAME..."
+
+useradd -m -s /bin/bash -c "$REALNAME" "$USERNAME"
+
+echo "$USERNAME:password123" | chpasswd
+
+echo "$USERNAME ALL=(ALL:ALL) ALL" > /etc/sudoers.d/$USERNAME
+chmod 440 /etc/sudoers.d/$USERNAME
+
+usermod -aG sudo,audio,video,plugdev,netdev "$USERNAME"
+
+echo "User $USERNAME created successfully!"

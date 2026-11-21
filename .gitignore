@@ -1,0 +1,15 @@
+# Debian Live Build generated files
+.build/
+binary/
+chroot/
+cache/
+
+# Generated disk images
+*.iso
+*.img
+*.squashfs
+
+# Temporary files
+*.tmp
+*.log
+*.lock

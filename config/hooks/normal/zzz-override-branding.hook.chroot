@@ -1,0 +1,23 @@
+#!/bin/sh
+set -e
+
+# Update TTY and network login banners
+echo "Andromeda Linux v1.0.0.2a \n \l" > /etc/issue
+echo "Andromeda Linux v1.0.0.2a \n \l" > /etc/issue.net
+
+# Overwrite /etc/os-release completely
+cat > /etc/os-release <<EOF
+NAME="Andromeda Linux"
+VERSION="1.0.0.2a"
+ID=andromeda
+ID_LIKE=debian
+PRETTY_NAME="Andromeda Linux v1.0.0.2a"
+VERSION_ID="1.0.0.2a"
+HOME_URL="https://github.com/SpideyBash4116/andromeda"
+BUG_REPORT_URL="https://github.com/SpideyBash4116/andromeda/issues"
+EOF
+
+# Optional: identify the Andromeda version to legacy scripts
+# echo "Andromeda-1.0.0.2a" > /etc/debian_version
+
+exit 0
