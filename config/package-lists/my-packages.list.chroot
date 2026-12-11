@@ -27,6 +27,7 @@ nethack-x11
 tree
 cmake
 clang
+systemd-sysv
 lightdm
 lightdm-gtk-greeter
 lightdm-gtk-greeter-settings
