@@ -49,8 +49,9 @@ LB_ZSYNC="false"
 # NEVER, *EVER*, *E*V*E*R* SET THIS OPTION to false.
 LB_BUILD_WITH_CHROOT="true"
 
-# Set debian-installer
-LB_DEBIAN_INSTALLER="none"
+# Include Debian Installer in live-installer mode.
+# This installs the existing Andromeda live filesystem to the target disk.
+LB_DEBIAN_INSTALLER="live"
 
 # Set debian-installer suite
 LB_DEBIAN_INSTALLER_DISTRIBUTION="testing"
